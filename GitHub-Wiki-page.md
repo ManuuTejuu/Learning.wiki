@@ -9,3 +9,9 @@ We will have a journey regarding the software documentation using markdown langu
 
 ### Anger Management
 One should know how to control his anger. If not he should pay for what he is.
+
+| col1 | col2 | col3 |
+ --- | --- | --- |
+
+| India | Australia | U.S.A | Russia | China |
+   --- | --- | --- | --- | --- 
