@@ -7,8 +7,8 @@ My name is manoj kumar. I am going to discuss all about software documentation u
 ## ManuuTejuu are Lovers!!!
 We will have a journey regarding the software documentation using markdown language **GitHub Wiki**.
 
-### Anger Management
-One should know how to control his anger. If not he should pay for what he is.
+### Data Management
+One should know how to control the data flow.
 
 | col1 | col2 | col3 |
  --- | --- | --- |
@@ -16,3 +16,13 @@ One should know how to control his anger. If not he should pay for what he is.
 
 | India | Australia | U.S.A | Russia | China |
    --- | --- | --- | --- | --- 
+
+| Information Type | Description |
+--- | ---
+| User Guide | This helps user to understand the features available for the respective software |
+| Admin Guide | This helps the admin person to refer himself to configuration related steps whenever required |
+| Context help | This is automatic help available at the software from the information icon |
+
+[manoj.handsomeguy@gmail.com](mailto:manoj.handsomegyu@gmail.com)
+ 
+
