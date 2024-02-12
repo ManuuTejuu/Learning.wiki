@@ -1,10 +1,15 @@
+#Table of contents
+1. [Hello Note](#Hello-Everyone)
+2. [ManuuTejuu](#manuutejuu-are-lovers)
+3. [Data](#data-management)
+
 Welcome to the Learning wiki!
 
 # Hello Everyone
 My name is manoj kumar. I am going to discuss all about software documentation using githubwiki today.
 
 
-## ManuuTejuu are Lovers!!!
+## ManuuTejuu are Lovers
 We will have a journey regarding the software documentation using markdown language **GitHub Wiki**.
 
 ### Data Management
@@ -24,5 +29,59 @@ One should know how to control the data flow.
 | Context help | This is automatic help available at the software from the information icon |
 
 [manoj.handsomeguy@gmail.com](mailto:manoj.handsomegyu@gmail.com)
+
+
+
+
+
+One should know how to control the data flow.
+
+| col1 | col2 | col3 |
+ --- | --- | --- |
+| Manuu | Tejuu | Lovers |
+
+| India | Australia | U.S.A | Russia | China |
+   --- | --- | --- | --- | --- 
+One should know how to control the data flow.
+
+| col1 | col2 | col3 |
+ --- | --- | --- |
+| Manuu | Tejuu | Lovers |
+
+| India | Australia | U.S.A | Russia | China |
+   --- | --- | --- | --- | --- 
+One should know how to control the data flow.
+
+| col1 | col2 | col3 |
+ --- | --- | --- |
+| Manuu | Tejuu | Lovers |
+
+| India | Australia | U.S.A | Russia | China |
+   --- | --- | --- | --- | --- 
+One should know how to control the data flow.
+
+| col1 | col2 | col3 |
+ --- | --- | --- |
+| Manuu | Tejuu | Lovers |
+
+| India | Australia | U.S.A | Russia | China |
+   --- | --- | --- | --- | --- 
+One should know how to control the data flow.
+
+| col1 | col2 | col3 |
+ --- | --- | --- |
+| Manuu | Tejuu | Lovers |
+
+| India | Australia | U.S.A | Russia | China |
+   --- | --- | --- | --- | --- 
+One should know how to control the data flow.
+
+| col1 | col2 | col3 |
+ --- | --- | --- |
+| Manuu | Tejuu | Lovers |
+
+| India | Australia | U.S.A | Russia | China |
+   --- | --- | --- | --- | --- 
+
  
 
