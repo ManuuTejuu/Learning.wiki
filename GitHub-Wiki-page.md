@@ -31,6 +31,11 @@ One should know how to control the data flow.
 [manoj.handsomeguy@gmail.com](mailto:manoj.handsomegyu@gmail.com)
 
 
+| Information Type | Description |
+ --- | ---
+| User Guide | asdfghjk |
+| Admin Guide | asdfghjkl |
+| Context Help | qwertyuio |
 
 
 
