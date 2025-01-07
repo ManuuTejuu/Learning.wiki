@@ -7,7 +7,7 @@ Welcome to the Learning wiki!
 
 # Hello Everyone
 My name is manoj kumar. I am going to discuss all about software documentation using githubwiki today.
-![ Sanaatani] (C:/Users/manoj.kumar/OneDrive-Subex Limited/Desktop 1/Coding/Images/Sanaatani.jpeg "Deputy Chief Minister of AP")
+![Sanaatani](https://github.com/user-attachments/assets/7836b341-aab2-4b19-a0fe-fe7d36d9c13e)
 
 
 ## ManuuTejuu are Lovers
