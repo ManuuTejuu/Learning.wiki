@@ -1,7 +1,7 @@
 #Table of contents
 1. [Hello Note](#Hello-Everyone)
 2. [ManuuTejuu](#manuutejuu-are-lovers)
-3. [Data](#data-management)
+3. [Data Management](#data-management)
 
 Welcome to the Learning wiki!
 
