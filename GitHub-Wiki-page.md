@@ -2,6 +2,7 @@
 1. [Hello Note](#Hello-Everyone)
 2. [ManuuTejuu](#manuutejuu-are-lovers)
 3. [Data Management](#data-management)
+4. [My Country](#My-Country)
 
 Welcome to the Learning wiki!
 
