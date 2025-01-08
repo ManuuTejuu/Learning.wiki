@@ -20,6 +20,9 @@ We will have a journey regarding the software documentation using markdown langu
 
 <a href="https://youtu.be/zHiKFSBO_JE?si=Rvfq6pMdxVIeO7ej" target="_blank">Click to view the video</a>
 
+<a href="https://youtu.be/zHiKFSBO_JE?si=Rvfq6pMdxVIeO7ej" style="display:inline-block; padding:10px 20px; background-color:#007bff; color:white; text-align:center; text-decoration:none; border-radius:5px;" target="_blank">Watch Video</a>
+
+
 ### Data Management
 One should know how to control the data flow.
 
