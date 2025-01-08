@@ -18,6 +18,8 @@ We will have a journey regarding the software documentation using markdown langu
 
 [Watch Video here](https://youtu.be/zHiKFSBO_JE?si=Rvfq6pMdxVIeO7ej){target="_blank"}
 
+<a href="https://youtu.be/zHiKFSBO_JE?si=Rvfq6pMdxVIeO7ej" target="_blank">Click to view the video</a>
+
 ### Data Management
 One should know how to control the data flow.
 
