@@ -13,7 +13,7 @@ My name is manoj kumar. I am going to discuss all about software documentation u
 ## ManuuTejuu are Lovers
 We will have a journey regarding the software documentation using markdown language **GitHub Wiki**.
 <div align="left">
-[Watch it Here](https://www.google.com)
+[Watch it Here](https://google.com)
 </div>
 
 ### Data Management
